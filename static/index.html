@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>EmerAid – Emergency Response Portal</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#ff2e2e">
+</head>
+<body>
+  <header>
+    <h1>EmerAid – Emergency Response Portal</h1>
+  </header>
+
+  <main>
+    <!-- SOS -->
+    <button id="sosBtn" class="sos">🚨 SOS</button>
+
+    <!-- Report -->
+    <section id="reportSection">
+      <h2>Report Emergency</h2>
+      <form id="reportForm">
+        <input type="text"  id="name"     placeholder="Name" required>
+        <input type="tel"   id="phone"    placeholder="Phone" required>
+        <input type="text"  id="location" placeholder="Location" required>
+        <textarea id="issue" placeholder="Describe Issue" required></textarea>
+        <button type="submit">Submit Report</button>
+      </form>
+    </section>
+
+    <!-- Helplines -->
+    <section id="helplines">
+      <h2>Emergency Helplines</h2>
+      <div class="grid">
+        <a href="tel:112" class="card">🚨 112 – National Emergency</a>
+        <a href="tel:100" class="card">👮 100 – Police</a>
+        <a href="tel:101" class="card">🚒 101 – Fire</a>
+        <a href="tel:108" class="card">🚑 108 – Ambulance</a>
+        <a href="tel:181" class="card">🧒 181 – Women & Child</a>
+        <a href="tel:1098" class="card">👶 1098 – Child Helpline</a>
+        <a href="tel:1906" class="card">🚢 1906 – NDRF</a>
+        <a href="tel:155260" class="card">💻 155260 – Cyber Crime</a>
+      </div>
+    </section>
+    <!-- ===== SAFETY GUIDE (expanded) ===== -->
+<section id="Safety">
+    <h2>HRS Safety Information</h2>
+    <ul>
+        <li>Always keep your phone GPS/location enabled for quick assistance.</li>
+        <li>Press the SOS button only in real emergencies.</li>
+        <li>Fill out the emergency report form accurately with name, phone, and location.</li>
+        <li>Share helpline numbers with family/friends for quick access.</li>
+        <li>Follow local disaster guidelines in case of natural calamities.</li>
+        <li>Keep a small first aid kit handy for immediate use.</li>
+    </ul>
+</section>
+
+  </main>
+
+  <footer>© 2025 EmerAid – Built for citizens, students & NGOs.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
